@@ -1,0 +1,35 @@
+/* Make the background colour grey */
+body {
+    background-color: #808080; /* Standard Grey */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Make h3 colour green (Default for all h3) */
+h3 {
+    color: green;
+}
+
+/* Make a class to apply the colour blue to three h3 */
+.blue-text {
+    color: blue;
+}
+
+/* Make one h3 colour red */
+#red-heading {
+    color: red;
+}
+
+/* Optional styling to keep things neat */
+.abc-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
